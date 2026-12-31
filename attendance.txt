@@ -1,0 +1,4 @@
+Ali:Present
+Maryam:Absent
+Reza:Present
+Sara:Present
